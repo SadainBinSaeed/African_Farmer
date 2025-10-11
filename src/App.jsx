@@ -6,17 +6,27 @@
 // import { Login } from "./Components/Login";
 // import { HomePage } from "./Components/pages/HomePage";
 // import { HeroReplica } from "./Components/pages/HeroReplica";
-// import { SheepSection } from "./Components/pages/SheepSection"; // 👈 New page import (make sure file exists)
+// import { SheepSection } from "./Components/pages/SheepSection";
 // import ProfilePage from "./Components/pages/ProfilePage";
-// import QuotationRequest from "./Components/QuotationRequest";
+// import QuotationRequest from "./Components/QuotationRequest"; // 👈 Import kiya
+// import AddItem from "./Components/pages/AddItem";
+// import DeliveryQueue from "./Components/DeliveryQueue";
 
 // const App = () => {
 //   return (
 //     <Router>
 //       <Routes>
-      
-//         {/* Default Route → AccountType Page */}
-//         <Route path="/" element={<AccountType />} />
+//         {/* ✅ Default Route → AccountType + QuotationRequest ek sath */}
+//         <Route
+//           path="/"
+//           element={
+//             <div>
+//               <AccountType />
+//               <QuotationRequest /> {/* 👈 yeh AccountType ke neche show hoga */}
+//               <DeliveryQueue/>
+//             </div>
+//           }
+//         />
 
 //         {/* Login Page */}
 //         <Route path="/login" element={<Login />} />
@@ -27,11 +37,13 @@
 //         {/* HeroReplica Page */}
 //         <Route path="/hero" element={<HeroReplica />} />
 
-//         {/* 🐑 Sheep Category Page */}
+//         {/* Sheep Category Page */}
 //         <Route path="/sheep" element={<SheepSection />} />
 
-//         {/* 🐑 profile Page */}
-//         <Route path="/profile" element={<ProfilePage/>} />
+//         {/* Profile Page */}
+//         <Route path="/profile" element={<ProfilePage />} />
+
+//           <Route path="/additem" element={<AddItem/>} />
 
 //       </Routes>
 //     </Router>
@@ -39,8 +51,6 @@
 // };
 
 // export default App;
-
-
 
 import React from "react";
 import "./App.css";
@@ -52,7 +62,7 @@ import { HomePage } from "./Components/pages/HomePage";
 import { HeroReplica } from "./Components/pages/HeroReplica";
 import { SheepSection } from "./Components/pages/SheepSection";
 import ProfilePage from "./Components/pages/ProfilePage";
-import QuotationRequest from "./Components/QuotationRequest"; // 👈 Import kiya
+import QuotationRequest from "./Components/QuotationRequest";
 import AddItem from "./Components/pages/AddItem";
 import DeliveryQueue from "./Components/DeliveryQueue";
 
@@ -60,35 +70,32 @@ const App = () => {
   return (
     <Router>
       <Routes>
-        {/* ✅ Default Route → AccountType + QuotationRequest ek sath */}
-        <Route
-          path="/"
-          element={
-            <div>
-              <AccountType />
-              <QuotationRequest /> {/* 👈 yeh AccountType ke neche show hoga */}
-              <DeliveryQueue/>
-            </div>
-          }
-        />
+        {/* ✅ Default Route → Account Type */}
+        <Route path="/" element={<AccountType />} />
 
-        {/* Login Page */}
+        {/* ✅ Login Page */}
         <Route path="/login" element={<Login />} />
 
-        {/* Home Page */}
-        <Route path="/home" element={<HomePage />} />
-
-        {/* HeroReplica Page */}
+        {/* ✅ Client → HeroReplica */}
         <Route path="/hero" element={<HeroReplica />} />
 
-        {/* Sheep Category Page */}
+        {/* ✅ Supplier → Quotation Request */}
+        <Route path="/quotation" element={<QuotationRequest />} />
+
+        {/* ✅ Delivery → Delivery Queue */}
+        <Route path="/delivery" element={<DeliveryQueue />} />
+
+        {/* ✅ Home Page */}
+        <Route path="/home" element={<HomePage />} />
+
+        {/* ✅ Sheep Category */}
         <Route path="/sheep" element={<SheepSection />} />
 
-        {/* Profile Page */}
+        {/* ✅ Profile Page */}
         <Route path="/profile" element={<ProfilePage />} />
 
-          <Route path="/additem" element={<AddItem/>} />
-
+        {/* ✅ Add Item Page */}
+        <Route path="/additem" element={<AddItem />} />
       </Routes>
     </Router>
   );

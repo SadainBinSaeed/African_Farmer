@@ -1,39 +1,3 @@
-// import React from 'react'
-// import { FaFacebookF, FaTwitter, FaInstagram } from "react-icons/fa"
-
-// export const HomePage = () => {
-//     return (
-//         <div className='max-w-[1200px] w-full mx-auto mt-20 text-center '>
-//             <div><h2 className='text-center text-5xl font-semibold text-green-600'><span className='text-[80px] text-green-900 uppercase font-bold'>African</span><br />farmers market</h2></div>
-
-//             <div className='mt-30 '>
-//                 <p className='text-[30px]'>share us with others</p>
-//             </div>
-
-//             <div className='flex justify-center gap-5 m-10' >
-//                 <div className='bg-blue-800 text-white h-10 w-10 flex justify-center items-center rounded-full cursor-pointer'><FaFacebookF /></div>
-//                 <div className='bg-blue-500 text-white h-10 w-10 flex justify-center items-center rounded-full cursor-pointer'><FaTwitter /></div>
-//                 <div className='bg-linear-to-b from-orange-200 via-pink-700 to-purple-950 text-white h-10 w-10 flex justify-center items-center rounded-full cursor-pointer'> <FaInstagram /></div>
-//             </div>
-
-//             <div className='flex justify-center items-center gap-5 mt-30'>
-//                 <button className="bg-gradient-to-t from-green-500 to-green-800 text-white uppercase text-lg sm:text-xl rounded-lg h-[55px] w-[180px] sm:w-[200px] shadow-md hover:opacity-90 transition font-bold cursor-pointer">Sign in</button>
-
-//                 <h4 className='uppercase text-[20px]' >or</h4>
-//                 <button className="bg-gradient-to-t from-green-500 to-green-800 text-white uppercase text-lg sm:text-xl rounded-lg h-[55px] w-[180px] sm:w-[200px] shadow-md hover:opacity-90 transition font-bold cursor-pointer">Register</button>
-//             </div>
-
-//             <div className='mt-10'>
-//                 <p className='text-green-900 text-[22px]'> What we offer</p>
-//                 <h3 className='text-green-600 text-[22px] font-bold'>click here</h3>
-//             </div>
-
-
-//         </div>
-//     )
-// }
-
-
 import React from "react";
 import { FaFacebookF, FaTwitter, FaInstagram } from "react-icons/fa";
 import { useNavigate } from "react-router-dom"; // ✅ navigation ke liye import
@@ -87,7 +51,7 @@ export const HomePage = () => {
           or
         </h4>
 
-        <button className="bg-gradient-to-t from-green-500 to-green-800 text-white uppercase text-base sm:text-lg md:text-xl rounded-lg h-[50px] w-[160px] sm:w-[180px] md:w-[200px] shadow-md hover:opacity-90 transition font-bold cursor-pointer" onClick={() => navigate("/hero")}>
+        <button className="bg-gradient-to-t from-green-500 to-green-800 text-white uppercase text-base sm:text-lg md:text-xl rounded-lg h-[50px] w-[160px] sm:w-[180px] md:w-[200px] shadow-md hover:opacity-90 transition font-bold cursor-pointer" >
           Register
         </button>
 
